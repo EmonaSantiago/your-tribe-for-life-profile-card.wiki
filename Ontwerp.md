@@ -1,0 +1,1 @@
+![schets](https://github.com/EmonaSantiago/your-tribe-for-life-profile-card/blob/main/wiki_images/Schermafbeelding%202022-09-12%20om%2001.55.29.png)
