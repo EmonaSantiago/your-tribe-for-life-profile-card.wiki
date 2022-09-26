@@ -1,7 +1,7 @@
 Welcome to the your-tribe-for-life-profile-card wiki!
 
 * 📝 [Debriefing]()
-* 📐 [Ontwerp]()
+* 📐 [Ontwerp](https://github.com/EmonaSantiago/your-tribe-for-life-profile-card/wiki/Ontwerp)
 * 👀 [Analyse]()
 * 🔨 [Bouwen]()
 * 🔌 [Testen]()
