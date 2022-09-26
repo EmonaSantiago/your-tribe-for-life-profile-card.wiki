@@ -5,10 +5,8 @@ Welcome to the your-tribe-for-life-profile-card wiki!
 * 👀 [Analyse]()
 * 🔨 [Bouwen](https://github.com/EmonaSantiago/your-tribe-for-life-profile-card/wiki/Bouwen)
 * 🔌 [Testen]()
-* 🎁 [Presentatie]()
 
 ## Navigeer door deze Repository heen.
-* 💻 [Code]()
-* ❌ [Issues]()
-* 🧾 [Github Projects]()
+* 💻 [Code](https://github.com/EmonaSantiago/your-tribe-for-life-profile-card)
+
 
