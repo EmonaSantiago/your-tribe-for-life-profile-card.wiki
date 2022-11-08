@@ -1,6 +1,5 @@
 ## Eerste schetsen/ontwerpen
 Te zien aan de afbeeldingen was het eerste idee een boek te maken over mij. Maar snel kwam ik achter dat aan de hand van het boek je mij niet echt leerde kennen. Ook kwam ik te kort aan content/inhoud. 
-<img width="500" alt="schetsen visitekaartje" src="https://github.com/EmonaSantiago/your-tribe-for-life-profile-card/blob/main/wiki_images/Schermafbeelding%202022-09-12%20om%2001.55.29.png">
 <img width="600" alt="Schermafbeelding 2022-09-23 om 10 31 00" src="https://user-images.githubusercontent.com/90447045/192223516-5592752b-2b80-4cc7-88e4-94ef6a46c10f.png">
 <img width="548" alt="Schermafbeelding 2022-09-16 om 13 23 31" src="https://user-images.githubusercontent.com/90447045/192223590-b6558e3f-7bb6-439e-a7ee-b9ace64abeed.png">
 <img width="552" alt="Schermafbeelding 2022-09-16 om 13 23 42" src="https://user-images.githubusercontent.com/90447045/192223601-918b55df-957c-4050-804a-04e41e424fe1.png">
