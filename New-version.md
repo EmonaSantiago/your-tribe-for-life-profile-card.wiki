@@ -5,7 +5,11 @@
 <img width="300" alt="Schermafbeelding 2023-09-22 om 11 33 37" src="https://github.com/EmonaSantiago/your-tribe-for-life-profile-card/assets/90447045/da9d5e76-9732-41fc-a1f2-916c7c1a539d">
 <img width="300" alt="Schermafbeelding 2023-09-22 om 11 34 48" src="https://github.com/EmonaSantiago/your-tribe-for-life-profile-card/assets/90447045/50ae5925-7438-4bb4-aae3-5bc71dcb5015">
 
-
+## Navigeer door deze pagina heen. 
+* 👀 [Analyse](https://github.com/EmonaSantiago/your-tribe-for-life-profile-card/wiki/New-version#analyse-fase)
+* 📐 [Ontwerp](https://github.com/EmonaSantiago/your-tribe-for-life-profile-card/wiki/New-version#ontwerp-fase)
+* 🔨 [Bouwen](https://github.com/EmonaSantiago/your-tribe-for-life-profile-card/wiki/New-version#bouwen)
+* 🔌 [Testen](https://github.com/EmonaSantiago/your-tribe-for-life-profile-card/wiki/New-version#testen)
 
 ## Analyse-Fase
 - Week 1 :
