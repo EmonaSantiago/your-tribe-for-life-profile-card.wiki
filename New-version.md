@@ -78,6 +78,13 @@ https://github.com/EmonaSantiago/your-tribe-for-life-profile-card/wiki/Ontwerp
     - Introduction
     - Info
 
+### Set-up Slicemachine
+<img width="400" alt="Schermafbeelding 2023-09-19 om 14 31 55" src="https://github.com/EmonaSantiago/your-tribe-for-life-profile-card/assets/90447045/ec86c0b9-c15d-4bf6-ab6b-e949ce3ba819">
+<img width="400" alt="Schermafbeelding 2023-09-19 om 14 32 00" src="https://github.com/EmonaSantiago/your-tribe-for-life-profile-card/assets/90447045/074e528e-3c91-492d-9f69-599277014bd4">
+<img width="400" alt="Schermafbeelding 2023-09-19 om 14 32 40" src="https://github.com/EmonaSantiago/your-tribe-for-life-profile-card/assets/90447045/a79e8432-0e94-4027-9641-51a7369f18f2">
+<img width="400" alt="Schermafbeelding 2023-09-19 om 15 17 19" src="https://github.com/EmonaSantiago/your-tribe-for-life-profile-card/assets/90447045/a48c3e0e-a2ce-49d2-ac3b-be21bccbb857">
+
+
 ## Testen
     
 - Stappen Start Project
